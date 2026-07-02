@@ -32,7 +32,7 @@ jobs:
 
       # Runs a set of commands using the runners shell
       - name: Show branch and repository name
-        run: echo 'branch ${{github.head_ref}}, repo ${{github.repository}}'
+        run: echo 'branch ${{github.ref_name}}, repo ${{github.repository}}'
 
       - name: Show action that trigger workflow
         run: echo ${{github.event_name}}
